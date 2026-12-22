@@ -1,0 +1,315 @@
+{
+  "login": "longzu-ComputerScience",
+  "identity": {
+    "name": "Long Vũ",
+    "label": "Computer Science, UIT · VNU-HCM",
+    "statement": "I build AI systems and test whether they really work."
+  },
+  "intro": "Third-year Computer Science student at the University of Information Technology (UIT), VNU-HCM, working across AI engineering, software engineering and applied AI research. I care about sound evaluation, reproducible experiments and knowing why a result holds.",
+  "links": [
+    {
+      "text": "Portfolio",
+      "url": "https://longzucs.vercel.app"
+    },
+    {
+      "text": "LinkedIn",
+      "url": "https://www.linkedin.com/in/vuz-long-7b4744393/"
+    }
+  ],
+  "kaggle": {
+    "url": "https://github.com/longzu-ComputerScience/Soil-Grain-Size-from-Photos",
+    "title": "Soil grain size from photos",
+    "context": "Kaggle 2026, private leaderboard",
+    "rank": 19,
+    "teams": 1071,
+    "body": "Each soil is cut into tiles at 2, 4 and 10 px/mm, encoded by a frozen DINOv2 and pooled with gated attention into one grain-size curve. Trained on just 24 labelled soils.",
+    "metric": "Private error (EMD), lower is better",
+    "steps": [
+      {
+        "label": "First submission",
+        "value": 56.99782,
+        "short": "first try"
+      },
+      {
+        "label": "2 + 4 px/mm",
+        "value": 20.17883,
+        "short": "2 scales"
+      },
+      {
+        "label": "2 + 4 + 10 px/mm",
+        "value": 10.57924,
+        "short": "3 scales"
+      }
+    ],
+    "note": "Local validation ranked these three in the opposite order. The write-up explains why I submitted the last one anyway."
+  },
+  "sections": [
+    {
+      "heading": "Research",
+      "cards": [
+        {
+          "id": "llmembed",
+          "figure": "clusters",
+          "url": "https://github.com/longzu-ComputerScience/LLMEmbed",
+          "title": "Rare classes in long-tailed text",
+          "body": "Logit adjustment helps most where a class has fewer than 10 training examples.",
+          "foot": "R52 held-out test, mean of 3 seeds. Applied to an existing model, AG-CMF from LLMEmbed++.",
+          "data": {
+            "value": "50 to 61%",
+            "label": "rare-class F1"
+          }
+        },
+        {
+          "id": "prompt-attack",
+          "figure": "stream",
+          "url": "https://github.com/longzu-ComputerScience/rmit-hackathon-2026",
+          "title": "Multilingual prompt-attack detection",
+          "body": "Benign, jailbreak or injection, fine-tuned on a CPU. One fold stays untouched until the final check.",
+          "foot": "RMIT Hackathon 2026. Offline validation, not a leaderboard score.",
+          "data": {
+            "value": "0.896",
+            "label": "macro F1, 95% CI 0.879 to 0.911"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Systems",
+      "cards": [
+        {
+          "id": "optipack",
+          "figure": "packing",
+          "url": "https://github.com/AnhKhoaaaa/OptiPack",
+          "title": "OptiPack",
+          "body": "Measures items from photos, then plans how they fit in a carton in 3D.",
+          "foot": "Team project. My part: camera calibration, segmentation and stereo measurement."
+        },
+        {
+          "id": "analyst-agent",
+          "figure": "answer",
+          "url": "https://github.com/longzu-ComputerScience/analyst-agent",
+          "title": "Analyst Agent",
+          "body": "Vietnamese questions in, SQL, charts and cited findings out.",
+          "foot": "Team project. My part: the reviewer agent, access control and PII masking.",
+          "data": {
+            "question": "Vì sao doanh thu giảm?"
+          }
+        },
+        {
+          "id": "vmax-workflow",
+          "figure": "orbits",
+          "url": "https://github.com/longzu-ComputerScience/vmax-workflow",
+          "title": "Vmax Workflow",
+          "body": "A skill that makes coding agents research, verify and report honestly before they claim a task is done.",
+          "foot": "For Codex and Claude Code.",
+          "data": {
+            "steps": [
+              "research",
+              "build",
+              "verify"
+            ]
+          }
+        },
+        {
+          "id": "btree",
+          "figure": "btree",
+          "url": "https://github.com/longzu-ComputerScience/B-Tree-DBMS-Simulator",
+          "title": "B-Tree DBMS Simulator",
+          "body": "Two order-3 B-tree indexes over one table, with every split, merge and lookup drawn as it happens.",
+          "foot": "Next.js and FastAPI. Live at btree-dbms.vercel.app."
+        }
+      ]
+    }
+  ],
+  "more": [
+    {
+      "text": "Sắc Việt",
+      "url": "https://vietphuc-remix.vercel.app",
+      "note": "Vietnamese heritage-fashion studio"
+    },
+    {
+      "text": "Radix Trie Dictionary",
+      "url": "https://radix-trie-dictionary.vercel.app",
+      "note": "compressed trie, step by step"
+    },
+    {
+      "text": "7Scrum",
+      "url": "https://7-scrum.vercel.app",
+      "note": "doctor booking, team of five"
+    },
+    {
+      "text": "Energy Theft Detection",
+      "url": "https://github.com/longzu-ComputerScience/CS114----ML-Project---Energy-Theft-Detection",
+      "note": "imbalance-aware LightGBM"
+    }
+  ],
+  "stack": {
+    "heading": "Stack, read from the code",
+    "maxRepos": 16,
+    "minTools": 2,
+    "include": [
+      "AnhKhoaaaa/OptiPack"
+    ],
+    "exclude": [
+      "longzu-ComputerScience",
+      "PJ-sellingweb-attemp2",
+      "support-dkhp",
+      "ManageGDV"
+    ],
+    "names": {
+      "Soil-Grain-Size-from-Photos": "Soil Grain Size",
+      "rmit-hackathon-2026": "Prompt Attack",
+      "7Scrum--Doctor-Appointment-Booking": "7Scrum",
+      "Advanced_DSA-DictionaryVisualizatorUsingRadixTrie": "Radix Trie",
+      "Sac-Viet": "Sắc Việt",
+      "E-commerce--Recommendation--System": "E-commerce Recsys",
+      "CS114----ML-Project---Energy-Theft-Detection": "Energy Theft",
+      "AI-Challenge-2026---Video-Extracter": "Video Retrieval",
+      "ADSA_Final-Score-Prediction-Using-Computation-Graph": "Computation Graph",
+      "analyst-agent": "Analyst Agent",
+      "Persistent-Memory-Agent": "Memory Agent",
+      "Flight-Booking-Agent": "Flight Agent",
+      "B-Tree-DBMS-Simulator": "B-Tree DBMS",
+      "vmax-workflow": "Vmax Workflow"
+    },
+    "groups": [
+      {
+        "name": "Language",
+        "tools": [
+          {
+            "name": "Python",
+            "ext": [
+              "py",
+              "ipynb"
+            ]
+          },
+          {
+            "name": "TypeScript",
+            "ext": [
+              "ts",
+              "tsx"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Modelling",
+        "tools": [
+          {
+            "name": "PyTorch",
+            "deps": [
+              "torch"
+            ]
+          },
+          {
+            "name": "Transformers",
+            "deps": [
+              "transformers"
+            ]
+          },
+          {
+            "name": "scikit-learn",
+            "deps": [
+              "scikit-learn",
+              "sklearn"
+            ]
+          },
+          {
+            "name": "LightGBM",
+            "deps": [
+              "lightgbm"
+            ]
+          },
+          {
+            "name": "OpenCV",
+            "deps": [
+              "opencv-python",
+              "opencv-python-headless",
+              "opencv-contrib-python",
+              "opencv-contrib-python-headless",
+              "cv2"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Agents",
+        "tools": [
+          {
+            "name": "LangChain",
+            "deps": [
+              "langchain",
+              "langchain-core",
+              "langchain-openai"
+            ]
+          },
+          {
+            "name": "LangGraph",
+            "deps": [
+              "langgraph"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Backend",
+        "tools": [
+          {
+            "name": "FastAPI",
+            "deps": [
+              "fastapi"
+            ]
+          },
+          {
+            "name": "PostgreSQL",
+            "deps": [
+              "psycopg",
+              "psycopg2",
+              "psycopg2-binary",
+              "asyncpg",
+              "pg",
+              "supabase",
+              "@supabase/supabase-js"
+            ]
+          },
+          {
+            "name": "pytest",
+            "deps": [
+              "pytest"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Frontend",
+        "tools": [
+          {
+            "name": "React",
+            "deps": [
+              "react"
+            ]
+          },
+          {
+            "name": "Next.js",
+            "deps": [
+              "next"
+            ]
+          },
+          {
+            "name": "Tailwind",
+            "deps": [
+              "tailwindcss"
+            ]
+          },
+          {
+            "name": "Three.js",
+            "deps": [
+              "three"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "credit": "Several of these are team or university projects; each repository states its own scope and contributors."
+}
