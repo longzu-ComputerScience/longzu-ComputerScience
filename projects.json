@@ -42,11 +42,11 @@
       "description": "Full-stack interactive Vietnamese heritage-fashion studio with optional Gemini-powered guidance."
     },
     {
-      "id": "energy-theft",
-      "icon": "bolt",
-      "title": "Energy Theft Detection",
-      "url": "https://github.com/longzu-ComputerScience/CS114----ML-Project---Energy-Theft-Detection",
-      "description": "Supervised classification, class-imbalance-aware evaluation, LightGBM and an inference demo."
+      "id": "neophoenix",
+      "icon": "phoenix",
+      "title": "NeoPhoenix",
+      "url": "https://github.com/longzu-ComputerScience/NCKH-NeoPhoenix",
+      "description": "UIT Research Ideas Challenge 2026: **Promising Idea award**. Research on when an AI agent should retry an option that once failed."
     }
   ]
 }

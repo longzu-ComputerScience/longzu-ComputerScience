@@ -10,7 +10,7 @@ Sửa file trên GitHub rồi commit vào `main`. GitHub Actions tự vẽ lại
 
 Mỗi dự án có `id`, `icon`, `title`, `url`, `description`. Thứ tự trong file là thứ tự trong bảng. Chữ đặt giữa `**` được in đậm và tô màu nhấn. Thêm `"star": true` để gắn ngôi sao nổi bật cạnh tên dự án.
 
-`icon` có sẵn: `grains` (hạt), `prompt` (dấu nhắc lệnh), `box` (hộp), `chat` (hội thoại), `pattern` (hoa văn), `bolt` (tia sét). Muốn thêm hình mới thì vẽ lưới 13 × 13 trong `scripts/icons.mjs`.
+`icon` có sẵn: `grains` (hạt), `prompt` (dấu nhắc lệnh), `box` (hộp), `chat` (hội thoại), `pattern` (hoa văn), `bolt` (tia sét), `phoenix` (phượng hoàng). Muốn thêm hình mới thì vẽ lưới 13 × 13 trong `scripts/icons.mjs`.
 
 Chữ trong bảng tự khớp với chữ của GitHub khi cửa sổ đủ rộng: 16px ở trang repo, 14px ở trang profile. Ở cửa sổ hẹp và điện thoại không nhận biết được trang, nên dùng `textSize` trong `projects.json`: đặt `16` cho repo xem thử, `14` cho repo profile chính.
 
