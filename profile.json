@@ -1,0 +1,7 @@
+{
+  "headings": [
+    { "id": "hello", "level": 1, "text": ["Hi, I'm", "Long Vu"] },
+    { "id": "selected-work", "level": 2, "text": ["Selected work"] },
+    { "id": "contact", "level": 2, "text": ["Contact"] }
+  ]
+}
